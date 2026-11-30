@@ -14,3 +14,4 @@ python calculator.py
 
 ## Автор
 П'ятночко Ярослав, група КН-21
+# Test PAT
