@@ -1,4 +1,4 @@
-# Простий калькулятор
+ # Простий калькулятор
 
 Консольний калькулятор для виконання базових арифметичних операцій.
 Навчальний проєкт для вивчення Git, GitHub та Python.
@@ -80,12 +80,11 @@ calculator-project/
 
 ## Автор
 
-**Ім'я:** Ваше Ім'я Прізвище
-**Група:** XX-21
-**Email:** your.email@example.com
-**GitHub:** [your-username](https://github.com/your-username)
+**Ім'я:** Ярослав П'ятночко
+**Група:** KH-21
+**Email:** slavikpatnoco@gmail.com
+**GitHub:** [Eror](https://github.com/your-username)
 
 ## Ліцензія
 
 Навчальний проєкт. Використовується для вивчення Git під час навчальної практики.
-
